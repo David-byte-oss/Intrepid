@@ -1,0 +1,351 @@
+<style>
+.navbar{
+  background: rgba(255, 255, 255, 0.4);
+  opacity: 1;
+  backdrop-filter: blur(21px);
+  -webkit-backdrop-filter: blur(21px);
+  height: 60px;
+}
+.nav-link{
+  font: normal normal medium 22px/27px Helvetica Neue;
+  letter-spacing: 0px;
+  color: #000000 !important;
+  opacity: 1;
+  font-weight:400;
+}
+.nav-item{
+  width: 110px;
+  text-align: center;
+}
+.img-brand{
+  width: 40px;
+  height: 40px;
+}
+.boton_contacto{
+  border: none;
+  background: -webkit-linear-gradient(0deg, var(--color-naranja),var(--color-amarillo) );
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 20px;
+  width: 105px;
+    /* height: 47px; */
+}
+.item_menu_movil{
+  color:#000000;
+  text-decoration: none;
+  margin: 5% 0;
+  display: inline-block;
+}
+.iconos_contacto_nav{
+    width: 15px
+}
+.navbar-toggler:focus{
+  box-shadow: none;
+}
+button:focus:not(:focus-visible) {
+    outline: none !important;
+}
+.navbar-light .navbar-toggler {
+  color: unset;
+  border-color: transparent;
+}
+.modal-backdrop{
+  z-index: unset;
+  background-color: #000000;
+  backdrop-filter: blur(31px);
+}
+.modal-content{
+  background: transparent;
+  border-radius: 10px;
+  border: none;
+  /* backdrop-filter: blur(30px); */
+  /* -webkit-backdrop-filter: blur(30px); */
+}
+.modal-content p{
+  color: #ffffff;
+  /* font-size: 12px; */
+  margin-bottom: 2%;
+}
+.fade{
+  backdrop-filter: blur(5px);
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.img_evento{
+  width: 30px;
+  height: auto;
+  margin-left: 5%;
+  position: absolute;
+  top: 0;
+  
+}
+.titulo_events{
+  color: #ffffff;
+  margin-left: 20%;
+  position: absolute;
+  top: 5%;
+}
+.div_events{
+  border-bottom: #ffffff 1px solid;
+  margin: 8% 5% 0 5%;
+}
+.btn_contactar_2 {
+  background-color: #000000;
+  border: none;
+  border-radius: 30px;
+  width: 90px;
+  font-weight: 400;
+  height: 27px;
+  padding: 0;
+  /* height: 30px; */
+  /* padding: 3px; */
+  /* font-size: 16px; */
+  /* font-weight: bold; */
+    
+}
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.mySwiper2 .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mySwiper2  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.swiper-button-prev::after{
+    content: url("imagenes/index/flecha_l.svg");
+    
+}
+.swiper-button-next::after{
+    content: url("imagenes/index/flecha_b.svg");
+}
+@media (hover: hover) {
+  .boton_contacto:hover{
+    color: #ffffff;
+  }
+  .btn_contactar_2:hover{
+    background-color: transparent;
+    color: #000;
+    border: #000 solid 1px;
+      #img_mensaje{
+        content: url('imagenes/nav/mensaje_n.svg');
+      }
+  }
+}
+@media only screen and (max-width: 600px) {
+    .navbar{
+      padding: 10px 20px;
+    }
+    .div_events {
+      border-bottom: #ffffff 1px solid;
+      margin: 17% 5% 0 5%;
+    }
+}
+</style>
+
+<div class="collapse" id="collapseMenuMovil">
+  <div class="row g-0" style="background-color: #EAEAEA ; padding: 20px;">
+      <ul class="list-unstyled">
+        <li class="">
+          <a class="item_menu_movil" href="index.html#overview">About Us</a>
+        </li>
+        <!-- <li class="">
+          <a class="item_menu_movil" href="#!">Shop</a>
+        </li> -->
+        <li class="">
+          <a class="item_menu_movil" href="index.html#Contact">Contac Us</a>
+        </li>
+        <li class="">
+          <a class="item_menu_movil" href="#!"  data-bs-toggle="modal" data-bs-target="#exampleModal">Gallery</a>
+        </li>
+        <li class="" >
+          <a class="item_menu_movil"  href="sms:+18153043085?body=Hello!%20I'm%20looking%20for%20a%20little%20more%20energy%20and%20therefore%20I%20want%20to%20place%20an%20order%20for%20my%20favorite%20drink,%20Mr.%20Intrepid.%20Could%20you%20help%20me%20with%20that?%20Thank%20you!%20🏍️😎">
+            <button type="button" class="btn btn-success btn_contactar_2">
+              Order
+              <img loading="lazy" src="imagenes/nav/mensaje.svg" style="margin: 0 5%;" id="img_mensaje" class="iconos_contacto_nav" alt="Order intrepid">
+            </button>
+          </a>
+        </li>
+        
+      </ul>
+  </div>
+</div>
+<nav class="navbar navbar-light  navbar-expand-lg ">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="imagenes/nav/logo.svg" alt="" class="img-brand" >
+    </a>
+    <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#collapseMenuMovil" aria-expanded="false" aria-controls="collapseMenuMovil">
+      <img src="imagenes/nav/menu.svg" class="img-fluid" id="menu_movil" style="width: 40px;" alt="">
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav" style="justify-content: flex-end;">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#overview">About Us</a>
+        </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link" href="#!">Shop</a>
+        </li> -->
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#Contact">Contac Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#!"  data-bs-toggle="modal" data-bs-target="#exampleModal">Gallery</a>
+        </li>
+        <li class="nav-item" style="width: auto;">
+          <a class="nav-link" href="https://www.facebook.com/share/14nuYkYnTB/?mibextid=wwXIfr" target="_blank">
+              <img loading="lazy" src="imagenes/nav/facebook.svg" width="15px" height="15px" alt="">
+          </a>
+        </li>
+        <li class="nav-item" style="width: auto;">
+          <a class="nav-link" href="https://www.instagram.com/mr._intrepid?igsh=MWtqb2V1MDlveDBobA==" target="_blank">
+              <img loading="lazy"  src="imagenes/nav/instagram.svg" width="15px" height="15px" alt="">
+          </a>
+        </li>
+        <li class="nav-item" style="width: auto;">
+          <a class="nav-link" href="https://www.tiktok.com/@mr.intrepid?_t=ZM-8stnPR37Ssf&_r=1" target="_blank">
+              <img loading="lazy" src="imagenes/nav/tiktok.svg" width="15px" height="15px" alt="">
+          </a>
+        </li>
+        <li class="nav-item" >
+          <a class="nav-link"  href="sms:+18153043085?body=Hello!%20I'm%20looking%20for%20a%20little%20more%20energy%20and%20therefore%20I%20want%20to%20place%20an%20order%20for%20my%20favorite%20drink,%20Mr.%20Intrepid.%20Could%20you%20help%20me%20with%20that?%20Thank%20you!%20🏍️😎">
+            <button type="button" class="btn btn-success btn_contactar_2">
+              Order
+              <img loading="lazy" src="imagenes/nav/mensaje.svg" style="margin: 0 0  0 5%;" id="img_mensaje" class="iconos_contacto_nav" alt="Order intrepid">
+            </button>
+          </a>
+        </li>
+        
+        
+      </ul>
+    </div>
+    
+  </div>
+</nav>
+
+<!-- Modal events-->
+<div class="modal fade" id="exampleModal"  tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog  modal-dialog-centered modal-xl">
+    <!-- <div class="modal-header d-block d-lg-none">
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div> -->
+    <div class="modal-content">
+      <div class="modal-body">
+      <button type="button" class="btn-close d-block d-lg-none" data-bs-dismiss="modal" aria-label="Close" style="position: absolute;right: 5%;"></button>
+       <!-- Swiper -->
+        <div class="row g-0">
+
+        
+      <div class="swiper mySwiper2">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/01.webp" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/02.webp" alt="">
+
+          </div>
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/03.webp" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/04.webp" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/05.webp" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/06.webp" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/07.webp" alt="">
+          </div>
+          <div class="swiper-slide">
+            <img src="imagenes/nav/galery/carrusel/08.webp" alt="">
+          </div>
+          
+        </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        <!-- <div class="swiper-pagination"></div> -->
+      </div>
+    </div>
+      <div class="row g-0 mt-3 justify-content-center" style="text-align: center;">
+          <a href="gallery.html" style="display: inline-block;" >
+            <button type="button" class="btn btn-light" style="border-radius: 30px; width: 160px;">See full gallery</button>
+        </a>
+      </div>
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+$('#collapseMenuMovil').on('show.bs.collapse', function () {
+  $("#menu_movil").attr("src","imagenes/nav/cerrar.svg");
+  
+})
+$('#collapseMenuMovil').on('hide.bs.collapse', function () {
+  $("#menu_movil").attr("src","imagenes/nav/menu.svg");
+})
+$('.item_menu_movil').on('click', function() {
+  $('#collapseMenuMovil').collapse('hide');
+})
+$(".btn_contactar_2").mouseenter(function(){
+  $("#img_mensaje").attr("src","imagenes/nav/mensaje_n.svg");
+   
+});
+$(".btn_contactar_2").mouseleave(function(){
+  $("#img_mensaje").attr("src","imagenes/nav/mensaje.svg");
+
+});
+var swiper2 = new Swiper(".mySwiper2", {
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      breakpoints: {
+            375: {
+                slidesPerView: 1,
+                spaceBetween: 10,
+            },
+            576: {
+                slidesPerView: 1,
+                spaceBetween: 10,
+                slidesPerGroup: 0,
+                loop: false,
+            },
+            776:{
+              slidesPerView: 2,
+              spaceBetween: 10,
+            },
+            992: {
+                slidesPerView: 3,
+                spaceBetween: 10,
+            },
+            1200:{
+                slidesPerView: 3,
+                spaceBetween: 10,
+                slidesPerGroup: 4,
+                loop: true,
+            }
+        }
+    });
+
+  
+
+</script>

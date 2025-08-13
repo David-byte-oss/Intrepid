@@ -1,0 +1,13 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 54" width="54" height="54">
+	<title>flecha_b-svg</title>
+	<style>
+		.s0 { fill: #e0e0e0 } 
+		.s1 { fill: none;stroke: #f7f7f7;stroke-linecap: round;stroke-width: 3 } 
+	</style>
+	<g id="Grupo_10">
+		<g id="Grupo_8">
+			<path id="Elipse_4" class="s0" d="m27 0c14.9 0 27 12.1 27 27 0 14.9-12.1 27-27 27-14.9 0-27-12.1-27-27 0-14.9 12.1-27 27-27z"/>
+			<path id="Trazado_32" fill-rule="evenodd" class="s1" d="m29.3 15.2l-9.1 12.5 9.1 11.1"/>
+		</g>
+	</g>
+</svg>

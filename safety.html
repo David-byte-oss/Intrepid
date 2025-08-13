@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- GSAP-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.js" ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/animation.gsap.min.js" ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.1/gsap.js" ></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/debug.addIndicators.min.js" ></script>
+    <script src="https://use.fontawesome.com/releases/v5.15.4/js/all.js" async data-auto-a11y="true"></script>
+     <!-- GSAP-->
+     <!-- js -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js" ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js" async ></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js"  integrity="sha384-skAcpIdS7UcVUC05LJ9Dxay8AXcDYfBJqt1CJ85S/CFujBsIzCIv+l9liuYLaMQ/" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css"  rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+     <!-- JS -->
+    <script src="https://use.fontawesome.com/releases/v5.15.4/js/all.js" async data-auto-a11y="true"></script>
+    <link rel="icon" href="imagenes/nav/favicon.png">
+    <title>Safety and Regulations</title>
+</head>
+<style>
+.img_banner{
+    border-radius: 20px;
+}
+.div_caption_carrousel{
+    position: absolute;
+    bottom: 10%;
+    margin-right: 10%;
+  
+}
+.div_modalidades{
+    justify-content: center;
+    text-align: -webkit-left;
+    margin: 0 6%;
+}
+.img_modalidad{
+    width: 80px;
+}
+.div_contenido{
+    text-align: -wenkit-left;
+    padding: 0 20px ;
+}
+.div_imagen{
+    padding: 0 25px ;
+
+}
+.titulos{
+    font-weight: bold;
+}
+img {
+  pointer-events: none;
+}
+/* Safari 10.1+ */
+@media not all and (min-resolution:.001dpcm) {
+     
+}
+/* (1920x1080) Full HD Display */
+@media (min-width: 1920px) and (max-width: 2560px)  {
+            
+}
+@media only screen and (max-width: 1200px){
+           
+}
+/*laptops*/
+@media only screen and (max-width: 992px) {
+           
+}
+/*tablets*/
+@media only screen and (max-width: 768px) {
+        
+}
+@media only screen and (max-width: 600px) {
+  .img_banner{
+    height: 500px;
+    object-fit: cover;
+    object-position: left;
+    border-radius: unset;
+  }
+        
+}
+</style>
+<body>
+    <div class="container-fluid g-0" id="navegador"></div>
+    <div class="row g-0 justify-content-center" >
+        <div class="col-lg-11" style="position: relative;">
+            <img src="imagenes/safety/Safety.png" class="img-fluid img_banner" alt="">
+            <div class="div_caption_carrousel d-block d-md-block">
+                <div class="row g-0" style="justify-content: right; width: 100%;">
+                    <div class="col-10 col-lg-4">
+                        <h3 style="color: #ffffff;">Safety and Regulations</h3>
+                        <p style="color: #ffffff;">At Mr. Intrepid, the health and well-being of our customers are of paramount importance. We understand that there have been concerns about the consumption of energy drinks, and we would like to address those concerns transparently. Here’s how we address the main concerns</p>
+                    </div>
+
+                </div>
+              
+            </div>
+        </div>
+    </div>
+    <div class="row g-0 my-5  div_modalidades" >
+        <div class="col-md-3 col-lg-4" id="ams">
+          <div class="row g-0">
+              <div class="col-md-12 div_imagen" >
+                <img src="imagenes/safety/intrepid iconos-10.svg" class="img_modalidad" alt="">
+              </div> 
+              <div class="col-md-12 div_contenido">
+                  <p class="titulos" >Caffeine Content</p>
+                  <p>Energy drinks are often criticized for their high caffeine content, which can lead to adverse effects such as jitters, increased heart rate, and even potential health risks. At Mr. Intrepid, we are committed to providing our customers with an energy boost that is both effective and safe. Our energy drink contains a moderate amount of caffeine, carefully balanced to provide the desired energy without causing excessive stimulation. We list the caffeine content prominently on our packaging, enabling consumers to make informed choices.</p>
+              </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-lg-4">
+          <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                  <img src="imagenes/safety/intrepid iconos-11.svg" class="img_modalidad" alt="">
+                </div> 
+                <div class="col-md-12 div_contenido">
+                  <p class="titulos" >Sugar Levels</p>
+                  <p>High sugar content in energy drinks can contribute to weight gain, tooth decay, and other health issues. We have taken a proactive step by formulating our energy drink with low sugar content. We use natural sweeteners and flavorings whenever possible, maintaining a delicate balance between taste and health. This helps our customers enjoy the refreshing taste of our energy drink without worrying about excessive sugar intake.</p>
+              </div>
+          </div>
+        </div>
+      <div class="col-md-3 col-lg-4" id="consultoria">
+          <div class="row g-'">
+              <div class="col-md-12 div_imagen">
+                <img src="imagenes/safety/intrepid iconos-12.svg" class="img_modalidad" alt="">
+              </div> 
+              <div class="col-md-12 div_contenido">
+                <p class="titulos">Transparency and Labeling</p>
+                <p>We believe in full transparency when it comes to our product’s ingredients. Our labeling clearly lists all the components of our energy drink, including caffeine, sugars, vitamins, and other additives. We also provide detailed nutritional information to empower our customers to make informed decisions based on their dietary needs.</p>
+              </div>
+          </div>
+        </div>
+    </div>
+    <div class="row g-0 my-5  div_modalidades" >
+        <div class="col-md-3 col-lg-4" id="ams">
+          <div class="row g-0">
+              <div class="col-md-12 div_imagen" >
+                <img src="imagenes/safety/intrepid iconos-13.svg" class="img_modalidad" alt="">
+              </div> 
+              <div class="col-md-12 div_contenido">
+                  <p class="titulos" >Responsible Consumptiont</p>
+                  <p>Education is key to responsible energy drink consumption. We actively promote guidelines for responsible consumption on our website, social media platforms, and product packaging. We advise our customers not to exceed recommended daily intake levels and encourage them to consult with healthcare professionals if they have concerns about their caffeine intake.</p>
+              </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-lg-4">
+          <div class="row g-0">
+                <div class="col-md-12 div_imagen">
+                  <img src="imagenes/safety/intrepid iconos-14.svg" class="img_modalidad" alt="">
+                </div> 
+                <div class="col-md-12 div_contenido">
+                  <p class="titulos" >Product Innovation</p>
+                  <p>Mr. Intrepid Energy Drink is committed to continuous improvement. We invest in research and development to explore innovative ingredients that could provide sustained energy without compromising health. We are dedicated to staying at the forefront of scientific advancements to deliver products that prioritize both efficacy and safety.</p>
+              </div>
+          </div>
+        </div>
+      <div class="col-md-3 col-lg-4" id="consultoria">
+          <div class="row g-0">
+              <div class="col-md-12 div_imagen">
+                <img src="imagenes/safety/intrepid iconos-15.svg" class="img_modalidad" alt="">
+              </div> 
+              <div class="col-md-12 div_contenido">
+                <p class="titulos">Customer Feedback</p>
+                <p>We take customer feedback seriously. If any customer experiences adverse effects or has concerns about our energy drink, we encourage them to contact our customer service team. This allows us to address individual cases and gather valuable information for ongoing product improvement.</p>
+              </div>
+          </div>
+        </div>
+    </div>
+    <div class="row g-0 my-3 justify-content-center" style="text-align: center;">
+        <div class="col">
+            <a href="target.html" style="display: inline-block;" >
+                <button type="button" class="btn btn-outline-dark" style="border-radius: 30px; width: 200px; font-weight: bold;">Target Audience</button>
+            </a>
+        </div>
+    </div>
+    <div class="row g-0 mt-5 justify-content-center" id="footer"></div>
+
+
+</body>
+<script>
+   document.addEventListener('contextmenu', function(event) {
+        event.preventDefault();
+    });
+    $(document).ready(function() {
+        $('img').bind('contextmenu', function(e) {
+            return false;
+        });
+    });
+    $("#navegador").load("navbar.html");
+    $("#footer").load("footer.html");
+</script>
+</html>

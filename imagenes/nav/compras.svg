@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26.313" height="25.725" viewBox="0 0 26.313 25.725">
+  <g id="servicio-de-entrega" transform="translate(-6.25 -6.25)">
+    <path id="Trazado_28" data-name="Trazado 28" d="M114.258,7.5c0,.692,0,10.878,0,13.749a.37.37,0,0,0,.589.3l.875-.642a1.055,1.055,0,0,1,1.246,0l.843.615a1.056,1.056,0,0,0,1.246,0l.842-.617a1.055,1.055,0,0,1,1.246,0l.877.64a.37.37,0,0,0,.589-.3c0-2.87,0-13.048,0-13.741h-8.356Z" transform="translate(-99.03)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <path id="Trazado_29" data-name="Trazado 29" d="M18.435,30.725H30.008a1.3,1.3,0,0,0,1.3-1.287V8.773A1.308,1.308,0,0,0,29.984,7.5H8.8A1.307,1.307,0,0,0,7.5,8.8V29.109a1.635,1.635,0,0,0,1.655,1.615h9.28Z" transform="translate(0 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  </g>
+</svg>
